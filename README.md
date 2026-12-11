@@ -1,20 +1,20 @@
 <!--
   GitHub Profile README
   Repository: https://github.com/jpaezcantillana/jpaezcantillana
-  Update the profile content as your projects and skills evolve.
+  Design direction: midnight navy, electric blue and teal; restrained animation.
 -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0F172A,45:1E3A8A,100:0E7490&text=SOFTWARE%20DEVELOPER&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Android%20%E2%80%A2%20Python%20%E2%80%A2%20Web%20%E2%80%A2%20Applied%20AI&descAlignY=59&descSize=16&animation=fadeIn" alt="Software Developer banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&color=0:080D1A,45:142D52,100:087E8B&text=SOFTWARE%20DEVELOPMENT&fontSize=42&fontColor=F4F8FF&fontAlignY=36&desc=ANDROID%20%E2%80%A2%20PYTHON%20%E2%80%A2%20WEB%20%E2%80%A2%20APPLIED%20AI&descAlignY=58&descSize=16&animation=fadeIn" alt="Software development banner" />
 
-<a href="https://github.com/jpaezcantillana">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=1000&color=60A5FA&center=true&vCenter=true&width=820&lines=Building+useful+software+with+purpose;Android+%7C+Kotlin+%7C+Jetpack+Compose;Python+%7C+Flask+%7C+PostgreSQL;Exploring+Applied+AI+%26+Human-Agent+Workflows" alt="Animated introduction" />
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=950&color=72D5E8&center=true&vCenter=true&width=760&lines=Building+practical+software+with+purpose;Android+%7C+Kotlin+%7C+Jetpack+Compose;Python+%7C+Flask+%7C+PostgreSQL;Prompt+design+%7C+AI-assisted+development" alt="Animated developer focus" />
 </a>
 
 <p>
-  <a href="https://github.com/jpaezcantillana?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-1E40AF?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
-  <a href="https://github.com/jpaezcantillana/NOVA-PDF"><img src="https://img.shields.io/badge/Featured%20Project-NOVA%20PDF-0E7490?style=for-the-badge&logo=android&logoColor=white" alt="Featured project NOVA PDF" /></a>
+  <a href="https://github.com/jpaezcantillana?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-172D4D?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+  <a href="https://github.com/jpaezcantillana/NOVA-PDF"><img src="https://img.shields.io/badge/FEATURED-NOVA--PDF-087E8B?style=for-the-badge&logo=android&logoColor=white" alt="Featured project NOVA PDF" /></a>
 </p>
 
 </div>
@@ -23,120 +23,112 @@
 
 ## About me
 
-I'm a software developer interested in building practical applications that combine solid functionality, thoughtful user experience, and maintainable code.
+I enjoy turning ideas into useful software. My approach combines **clear requirements, thoughtful architecture, practical implementation, and continuous improvement** — with attention to both the user experience and the engineering behind it.
 
-My work and learning currently span **Android development, Python backends, web technologies, databases, and applied AI**. I enjoy taking an idea from its requirements and architecture through implementation, testing, and continuous improvement.
+My interests span native Android apps, Python backends, web platforms, and AI-assisted development. I also enjoy using structured prompts to break complex ideas into well-defined development phases, acceptance criteria, and review processes.
 
-- 📱 **Mobile:** Native Android applications with Kotlin and Jetpack Compose.
-- 🐍 **Backend:** Python, Flask, database design, authentication, and file-management workflows.
-- 🌐 **Web:** Responsive interfaces and application deployment.
-- 🤖 **Applied AI:** Prompt engineering, AI capabilities, and effective human–agent collaboration.
-- 🧩 **Engineering mindset:** Modular architecture, usability, security, and maintainability.
+- **Mobile development:** Kotlin, Jetpack Compose, and Android application architecture.
+- **Backend development:** Python, Flask, PostgreSQL, authentication, and data management.
+- **Web & deployment:** Responsive interfaces, Firebase, and application deployment workflows.
+- **AI & prompt design:** Prompt engineering, AI capabilities and limitations, and human–agent collaboration.
 
 ## Featured project
 
 <div align="center">
-
-<a href="https://github.com/jpaezcantillana/NOVA-PDF">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jpaezcantillana&repo=NOVA-PDF&theme=transparent&hide_border=true&border_radius=12" alt="NOVA-PDF repository card" />
-</a>
-
+  <a href="https://github.com/jpaezcantillana/NOVA-PDF">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jpaezcantillana&repo=NOVA-PDF&theme=tokyonight&hide_border=true&border_radius=14" alt="NOVA-PDF repository card" />
+  </a>
 </div>
 
-### [NOVA-PDF — Android PDF Reader](https://github.com/jpaezcantillana/NOVA-PDF)
+### [NOVA-PDF — Offline-first Android PDF reader](https://github.com/jpaezcantillana/NOVA-PDF)
 
-An **offline-first PDF reader and document library** built with **Kotlin and Jetpack Compose**. It focuses on keeping documents and reading information on the user's device, without requiring an account or cloud upload.
+A native Android PDF reader and document library built with **Kotlin, Jetpack Compose, Material 3, and Room**. Its main goal is to let people read and organize their documents locally, without requiring an account or uploading PDFs to a cloud service.
 
-- Import, open, read, and organize PDF documents locally.
-- Bookmarks, favorites, notes, reading progress, and document display-name editing.
-- Multilingual interface with **11 supported languages**.
-- Android-native document handling and a local data layer.
+**Highlights in the current version**
 
-> The repository documents the current implementation and its known limitations. See the project README for the exact feature and development status.
+- Import and open PDFs, including files shared from other apps.
+- Read with page rendering, pinch-to-zoom, and reading-position persistence.
+- Organize documents with favorites, bookmarks, notes, search, and editable display names.
+- Choose from **11 interface languages** and light, dark, or system themes.
+- Keep document processing on the device.
+
+<sub>NOVA-PDF is an evolving project. Its repository README describes the implemented features, current limitations, and build instructions.</sub>
 
 ## Technology stack
 
 <div align="center">
 
-### Languages & development
-
-<img src="https://skillicons.dev/icons?i=python,kotlin,html,css,js&theme=dark" alt="Python, Kotlin, HTML, CSS and JavaScript" />
-
-### Frameworks, platforms & databases
-
-<img src="https://skillicons.dev/icons?i=flask,androidstudio,firebase,postgres,sqlite&theme=dark" alt="Flask, Android Studio, Firebase, PostgreSQL and SQLite" />
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,gradle&theme=dark" alt="Git, GitHub, Visual Studio Code and Gradle" />
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,python,flask,postgres,sqlite,html,css,js,firebase,git,github,vscode&perline=7&theme=dark" alt="Technology stack: Kotlin, Android Studio, Python, Flask, PostgreSQL, SQLite, HTML, CSS, JavaScript, Firebase, Git, GitHub and VS Code" />
 
 </div>
 
-Alongside these tools, I'm interested in **Jetpack Compose, Material 3, MVVM, Room, DataStore, REST APIs, database-backed applications, and software architecture**.
+**Also exploring:** Jetpack Compose, Material 3, MVVM, Room, DataStore, REST APIs, application security, deployment, and maintainable software architecture.
 
-## Current areas of exploration
+## What I'm exploring
 
-| Area | Focus |
+| Focus | Topics |
 |:--|:--|
-| **Android applications** | Kotlin, Jetpack Compose, local persistence, accessibility, and polished mobile experiences. |
-| **Python platforms** | Flask applications, PostgreSQL, authentication, role-based access, and secure file workflows. |
-| **Music & MIDI software** | Digital instruments, MIDI workflows, interactive music theory, and desktop audio tools. |
-| **Applied AI** | Prompt design, AI-assisted development, model capabilities and limitations, and human–agent teamwork. |
+| **Native applications** | Android experiences, desktop utilities, local-first data, and polished interfaces. |
+| **Business platforms** | Workflow management, reporting, authentication, role-based access, and file handling. |
+| **Music & MIDI software** | MIDI workflows, virtual instruments, desktop audio, and interactive music tools. |
+| **AI-assisted engineering** | Structured prompting, task decomposition, agent workflows, and integration reviews. |
 
-These are development and learning areas; the public repository list is the best place to see projects that are available to explore.
+These are areas of ongoing development and exploration; public releases are listed in my repositories.
 
 ## Learning & professional development
 
 Recent learning through **Anthropic Academy**:
 
-- **Code 101** — foundational programming concepts.
-- **AI Capabilities and Limitations** — understanding what AI systems can and cannot do.
-- **Building Effective Human-Agent Teams (Beta)** — working effectively with AI agents and human oversight.
+- **Code 101** — programming fundamentals and computational thinking.
+- **AI Capabilities and Limitations** — understanding the strengths, boundaries, and responsible use of AI systems.
+- **Building Effective Human-Agent Teams (Beta)** — collaboration between people and AI agents.
 
-I'm especially interested in the intersection of software engineering, clear problem definition, and responsible use of AI tools.
+I'm interested in applying these ideas thoughtfully: using AI to support the development process while keeping requirements, validation, and final decisions clear.
 
-## GitHub at a glance
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=jpaezcantillana&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jpaezcantillana&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used programming languages" />
-
-</div>
+## GitHub activity
 
 <div align="center">
 
-<img width="72%" src="https://streak-stats.demolab.com?user=jpaezcantillana&theme=transparent&hide_border=true&border_radius=10" alt="GitHub contribution streak" />
+<a href="https://github.com/jpaezcantillana">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=jpaezcantillana&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&theme=tokyonight&border_radius=14&custom_title=GitHub%20Overview" alt="GitHub overview statistics" />
+</a>
+<a href="https://github.com/jpaezcantillana">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jpaezcantillana&layout=compact&langs_count=6&hide_border=true&theme=tokyonight&border_radius=14&custom_title=Most%20Used%20Languages" alt="Most used programming languages" />
+</a>
+
+<br />
+
+<img width="82%" src="https://streak-stats.demolab.com?user=jpaezcantillana&theme=tokyonight&hide_border=true&border_radius=14&date_format=M%20j%5B%2C%20Y%5D" alt="Total contributions, current streak and longest streak" />
 
 </div>
 
-## Contribution activity
+<sub>These cards are generated by third-party services and may occasionally be delayed or unavailable. Language statistics reflect code detected in repositories, not a measure of proficiency.</sub>
+
+## Contribution graph
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jpaezcantillana/jpaezcantillana/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jpaezcantillana/jpaezcantillana/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated snake moving through the GitHub contribution graph" src="https://raw.githubusercontent.com/jpaezcantillana/jpaezcantillana/output/github-contribution-grid-snake.svg" width="100%" />
+  <img alt="Animated snake following the GitHub contribution graph" src="https://raw.githubusercontent.com/jpaezcantillana/jpaezcantillana/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
 
 </div>
 
 ## Let's connect
 
-I'm always interested in learning, exchanging ideas, and building useful software. Explore my repositories to see what I'm working on:
+Thanks for visiting my profile. Feel free to explore my repositories, follow my progress, or connect through GitHub.
 
 <div align="center">
-
-<a href="https://github.com/jpaezcantillana"><img src="https://img.shields.io/badge/GitHub-jpaezcantillana-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
-<a href="https://github.com/jpaezcantillana?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-2563EB?style=for-the-badge&logo=git" alt="GitHub repositories" /></a>
-
+  <a href="https://github.com/jpaezcantillana"><img src="https://img.shields.io/badge/GitHub-jpaezcantillana-18243A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+  <a href="https://github.com/jpaezcantillana?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-Explore-087E8B?style=for-the-badge&logo=git&logoColor=white" alt="Explore projects" /></a>
 </div>
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=115&section=footer&color=0:0F172A,50:1E3A8A,100:0E7490" alt="Decorative footer banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:080D1A,50:142D52,100:087E8B" alt="Decorative profile footer" />
 
-<sub>Building, learning, and improving — one project at a time.</sub>
+<sub>Build with purpose. Learn continuously. Improve every iteration.</sub>
 
 </div>
