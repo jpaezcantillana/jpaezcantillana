@@ -1,15 +1,15 @@
 name: Update contribution snake
 
 on:
-  # Regenerate the animation every day.
   schedule:
-    - cron: "0 0 * * *"
-  # Allow a manual run from the Actions tab.
+    - cron: "17 0 * * *"
   workflow_dispatch:
-  # Also regenerate after updates to the profile README on main.
   push:
     branches:
       - main
+    paths:
+      - "README.md"
+      - ".github/workflows/snake.yml"
 
 permissions:
   contents: write
@@ -17,7 +17,7 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - name: Generate light and dark contribution animations
         uses: Platane/snk/svg-only@v3
